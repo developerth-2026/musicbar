@@ -1,0 +1,15 @@
+{
+  "name": "musicbar",
+  "version": "1.0.0",
+  "description": "it's a project(musicbar) with tailwindcss for my resume",
+  "license": "ISC",
+  "author": "AliTohidloo",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "liveserver": "^0.1.20"
+  }
+}

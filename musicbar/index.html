@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>musicbar</title>
+  </head>
+  <body>
+    
+    
+
+<nav class="bg-neutral-primary  fixed w-full z-20 top-0 border-b border-gray-300/20">
+  <div class=" flex flex-wrap items-center justify-between mx-auto p-4">
+  <a href="" class="flex items-center space-x-3 rtl:space-x-reverse ml-4">
+      <svg xmlns="http://www.w3.org/2000/svg"
+     class="w-7 h-7 text-[#D4AF37]"
+     viewBox="0 0 24 24"
+     fill="currentColor">
+
+  <path d="M12 3v12.55A4 4 0 1 0 14 19V7h6V3h-8z"/>
+</svg>
+      <span class="self-center text-xl text-heading font-semibold whitespace-nowrap mr-5 text-blue">Melody</span>
+  </a>
+  <div class="flex items-center md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+      <button type="button" class="flex text-sm bg-neutral-primary rounded-full md:me-0 focus:ring-4 focus:ring-neutral-tertiary  md:mr-7 " data-dropdown-offset-skidding="-40" data-dropdown-offset-distance="12" id="user-menu-button" aria-expanded="false" data-dropdown-toggle="user-dropdown" data-dropdown-placement="bottom">
+        <span class="sr-only">Open user menu</span>
+        <img class="w-8 h-8 rounded-full" src="/images.jpeg" alt="user photo">
+      </button>
+      <!-- Dropdown menu -->
+       <div class="z-50 hidden bg-neutral-primary-medium border border-gray-300/20 rounded-base shadow-lg w-44 " id="user-dropdown">
+        <div class="px-4 py-3 text-sm border-b border-gray-300/20">
+          <span class="block text-heading font-medium">Joseph McFall</span>
+          <span class="block text-body truncate">name@flowbite.com</span>
+        </div>
+        <ul class="p-2 text-sm text-body font-medium" aria-labelledby="user-menu-button">
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Dashboard</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Settings</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Earnings</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Sign out</a>
+          </li>
+        </ul>
+      </div>
+      <button data-collapse-toggle="navbar-user" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-user" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+      </button>
+  </div>
+  <div class="items-center justify-around hidden w-full md:flex md:w-auto md:order-1 md:mr-30" id="navbar-user">
+  <ul class="font-medium flex gap-5 flex-col p-4 md:p-0 mt-4 rounded-base md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0">
+
+    <li>
+      <a href="#" 
+      class="block py-2 px-3 text-black rounded md:bg-transparent md:p-0 hover:text-[#C49A5A] hover:underline decoration-solid decoration-2 underline-offset-4 transition duration-300" 
+      aria-current="page">
+      Home
+      </a>
+    </li>
+
+    <li>
+      <a href="#" 
+      class="hover:text-[#C49A5A] hover:underline decoration-solid decoration-2 underline-offset-4 block py-2 px-3 text-heading rounded md:hover:bg-transparent md:p-0 transition duration-300">
+      About
+      </a>
+    </li>
+
+    <li>
+      <a href="#" 
+      class="hover:text-[#C49A5A] hover:underline decoration-solid decoration-2 underline-offset-4 block py-2 px-3 text-heading rounded md:hover:bg-transparent md:p-0 transition duration-300">
+      Services
+      </a>
+    </li>
+
+    <li>
+      <a href="#" 
+      class="hover:text-[#C49A5A] hover:underline decoration-solid decoration-2 underline-offset-4 block py-2 px-3 text-heading rounded md:hover:bg-transparent md:p-0 transition duration-300">
+      Pricing
+      </a>
+    </li>
+
+    <li>
+      <a href="#" 
+      class="hover:text-[#C49A5A] hover:underline decoration-solid decoration-2 underline-offset-4 block py-2 px-3 text-heading rounded md:hover:bg-transparent md:p-0 transition duration-300">
+      Contact
+      </a>
+    </li>
+
+  </ul>
+</div>
+</nav>
+<section class="sm:mt-17 mt-18">
+  <div class="relative w-screen mx-auto h-[1200px] sm:h-[600px] bg-[url('/pictures/background2.png')] bg-cover bg-center bg-no-repeat
+   sm:bg-[url('/pictures/background.png')] ">
+
+   <div class="absolute inset-0 flex items-center justify-center">
+  
+  <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 mt-40 sm:mt-48">
+
+    <!-- Listen Button -->
+    <button class="flex items-center gap-2 bg-[#D4AF37] hover:bg-[#C19F2F] text-white font-semibold text-sm sm:text-base px-6 sm:px-8 py-3 sm:py-4 rounded-full shadow-lg transition-all duration-300 hover:scale-105">
+      Listen Now
+
+      <svg xmlns="http://www.w3.org/2000/svg" 
+      class="w-4 h-4 sm:w-5 sm:h-5" 
+      viewBox="0 0 24 24" 
+      fill="none" 
+      stroke="currentColor" 
+      stroke-width="2" 
+      stroke-linecap="round" 
+      stroke-linejoin="round">
+
+        <line x1="5" y1="12" x2="19" y2="12"></line>
+        <polyline points="12 5 19 12 12 19"></polyline>
+
+      </svg>
+    </button>
+
+
+    <!-- Watch Button -->
+    <button class="flex items-center gap-2 bg-[#D4AF37] hover:bg-[#C19F2F] text-white font-semibold text-sm sm:text-base px-6 sm:px-8 py-3 sm:py-4 rounded-full shadow-lg transition-all duration-300 hover:scale-105">
+
+      <svg xmlns="http://www.w3.org/2000/svg" 
+      class="w-4 h-4 sm:w-5 sm:h-5" 
+      viewBox="0 0 24 24" 
+      fill="currentColor">
+
+        <path d="M8 5v14l11-7z"/>
+
+      </svg>
+
+      Watch Video
+
+    </button>
+
+  </div>
+
+</div>
+
+  </div>
+</section>
+<br><br>
+  
+<section>
+  <div class="md:flex md:justify-around gap-16">
+  <div class="text-center mx-auto md:text-start md:mx-0">
+    <div class="w-[50px] h-[50px] bg-[#D4AF37] rounded-lg flex items-center justify-center mx-auto md:mx-0">
+      <i class="fa-solid fa-music text-white text-3xl"></i>
+    </div>
+    <div class="w-[280px] mx-auto mt-3 md:mx-0 md:text-start">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, adipisci repudiandae? Optio atque harum recusandae vitae, temporibus, quas magnam assumenda repellat beatae tempore pariatur asperiores accusantium perspiciatis, non veniam minus?</div>
+  </div>
+  <div class="text-center mx-auto mt-10 md:mt-0 md:text-start md:mx-0">
+    <div class="w-[50px] h-[50px] bg-[#D4AF37] rounded-lg flex items-center justify-center mx-auto md:mx-0">
+      <i class="fa-solid fa-music text-white text-3xl"></i>
+    </div>
+    <div class="w-[280px] mx-auto mt-3 md:mx-0 md:text-start">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, adipisci repudiandae? Optio atque harum recusandae vitae, temporibus, quas magnam assumenda repellat beatae tempore pariatur asperiores accusantium perspiciatis, non veniام veniam minus?</div>
+  </div>
+  <div class="text-center mx-auto mt-10 md:mt-0 md:text-start md:mx-0">
+    <div class="w-[50px] h-[50px] bg-[#D4AF37] rounded-lg flex items-center justify-center mx-auto md:mx-0">
+      <i class="fa-solid fa-music text-white text-3xl"></i>
+    </div>
+    <div class="w-[280px] mx-auto mt-3 md:mx-0 md:text-start">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, adipisci repudiandae? Optio atque harum recusandae vitae, temporibus, quas magnam assumenda repellat beatae tempore pariatur asperiores accusantium perspiciatis, non veniam minus?</div>
+  </div>
+</div>
+</section>
+<br><br>
+<div class="sm:mr-[80%] text-2xl  font-bold text-center">Populer Songs</div>
+<div class="text-amber-400 relative left-[92%] -top-2 hidden sm:block ">View All <span class="text-xl ">→</span></div>
+<br><br>
+
+
+<section class="-mt-3 ">
+  <div class="flex flex-col sm:flex-row justify-center gap-6 w-full h-auto px-3">
+
+    <!-- Card 1 -->
+    <div class="w-full sm:w-[23%] h-[260px] border border-gray-200 rounded-2xl p-4">
+
+      <div class="w-[100px] h-[100px] bg-[url('/pictures/image.png')] bg-cover bg-no-repeat rounded-xl"></div>
+
+      <span class="text-2xl font-semibold block mt-4">
+        Lover
+      </span>
+
+      <div class="flex items-center justify-between mt-4 gap-2">
+
+        <p class="text-xs flex-1">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum tempora quae voluptates optio modi provident facilis
+        </p>
+
+        <button class="w-10 h-10 shrink-0 rounded-full bg-white flex items-center justify-center shadow-lg border border-amber-300 border-2">
+          <svg class="w-5 h-5 text-amber-300 ml-1" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- Card 2 -->
+    <div class="w-full sm:w-[23%] h-[260px] border border-gray-200 rounded-2xl p-4">
+
+      <div class="w-[100px] h-[100px] bg-[url('/pictures/image.png')] bg-cover bg-no-repeat rounded-xl"></div>
+
+      <span class="text-2xl font-semibold block mt-4">
+        Lover
+      </span>
+
+      <div class="flex items-center justify-between mt-4 gap-2">
+
+        <p class="text-xs flex-1">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum tempora quae voluptates optio modi provident facilis
+        </p>
+
+        <button class="w-10 h-10 shrink-0 rounded-full bg-white flex items-center justify-center shadow-lg border border-amber-300 border-2">
+          <svg class="w-5 h-5 text-amber-300 ml-1" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- Card 3 -->
+    <div class="w-full sm:w-[23%] h-[260px] border border-gray-200 rounded-2xl p-4">
+
+      <div class="w-[100px] h-[100px] bg-[url('/pictures/image.png')] bg-cover bg-no-repeat rounded-xl"></div>
+
+      <span class="text-2xl font-semibold block mt-4">
+        Lover
+      </span>
+
+      <div class="flex items-center justify-between mt-4 gap-2">
+
+        <p class="text-xs flex-1">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum tempora quae voluptates optio modi provident facilis
+        </p>
+
+       <button class="w-10 h-10 shrink-0 rounded-full bg-white flex items-center justify-center shadow-lg border border-amber-300 border-2">
+          <svg class="w-5 h-5 text-amber-300 ml-1" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- Card 4 -->
+    <div class="w-full sm:w-[23%] h-[260px] border border-gray-200 rounded-2xl p-4">
+
+      <div class="w-[100px] h-[100px] bg-[url('/pictures/image.png')] bg-cover bg-no-repeat rounded-xl"></div>
+
+      <span class="text-2xl font-semibold block mt-4">
+        Lover
+      </span>
+
+      <div class="flex items-center justify-between mt-4 gap-2">
+
+        <p class="text-xs flex-1">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum tempora quae voluptates optio modi provident facilis
+        </p>
+
+        <button class="w-10 h-10 shrink-0 rounded-full bg-white flex items-center justify-center shadow-lg border border-amber-300 border-2">
+          <svg class="w-5 h-5 text-amber-300 ml-1" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<br><br>
+<footer class="w-full bg-gray-900 text-white py-12">
+
+  <div class="max-w-7xl mx-auto px-6 
+  grid grid-cols-1 md:grid-cols-4 gap-10">
+
+
+    <!-- Brand -->
+    <div>
+
+      <a href="#" class="flex items-center gap-3">
+
+        <svg xmlns="http://www.w3.org/2000/svg"
+        class="w-8 h-8 text-[#D4AF37]"
+        viewBox="0 0 24 24"
+        fill="currentColor">
+
+        <path d="M12 3v12.55A4 4 0 1 0 14 19V7h6V3h-8z"/>
+
+        </svg>
+
+
+        <span class="text-2xl font-semibold">
+          Melody
+        </span>
+
+      </a>
+
+
+      <p class="text-gray-400 text-sm mt-4 leading-6">
+        Music. A brighter day for everyone.
+        Discover your favorite sounds and enjoy every moment.
+      </p>
+
+
+    </div>
+
+
+
+    <!-- Explore -->
+    <div>
+
+      <h3 class="text-lg font-semibold mb-4">
+        Explore
+      </h3>
+
+      <ul class="space-y-3 text-gray-400 text-sm">
+
+        <li>
+          <a href="#" class="hover:text-[#D4AF37]">
+            Trending
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="hover:text-[#D4AF37]">
+            New Releases
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="hover:text-[#D4AF37]">
+            Artists
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="hover:text-[#D4AF37]">
+            Albums
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+
+
+
+    <!-- Company -->
+    <div>
+
+      <h3 class="text-lg font-semibold mb-4">
+        Company
+      </h3>
+
+      <ul class="space-y-3 text-gray-400 text-sm">
+
+        <li>
+          About Us
+        </li>
+
+        <li>
+          Privacy Policy
+        </li>
+
+        <li>
+          Terms & Conditions
+        </li>
+
+        <li>
+          Contact
+        </li>
+
+      </ul>
+
+    </div>
+
+
+
+
+
+    <!-- Social -->
+    <div>
+
+      <h3 class="text-lg font-semibold mb-4">
+        Follow Us
+      </h3>
+
+
+      <p class="text-gray-400 text-sm mb-4">
+        Stay connected with Melody
+      </p>
+
+
+      <div class="flex gap-4">
+
+        <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-[#D4AF37]">
+          IG
+        </div>
+
+
+        <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-[#D4AF37]">
+          YT
+        </div>
+
+
+        <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-[#D4AF37]">
+          SP
+        </div>
+
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+
+  <!-- Bottom -->
+  <div class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-gray-700">
+
+    <p class="text-gray-500 text-sm text-center">
+      © 2025 Melody. All rights reserved.
+    </p>
+
+  </div>
+
+
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+  </body>
+</html>
